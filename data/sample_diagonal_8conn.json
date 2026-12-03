@@ -1,0 +1,20 @@
+{
+  "description": "8-neighbor diagonal bridge boundary test case",
+  "grid": [
+    [1, 0, 0, 2],
+    [0, 1, 0, 2],
+    [0, 0, 1, 0],
+    [2, 2, 0, 1]
+  ],
+  "start_row": 0,
+  "start_col": 0,
+  "new_color": 7,
+  "connectivity": 8,
+  "expected_grid": [
+    [7, 0, 0, 2],
+    [0, 7, 0, 2],
+    [0, 0, 7, 0],
+    [2, 2, 0, 7]
+  ],
+  "expected_cells_painted": 4
+}

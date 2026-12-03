@@ -1,0 +1,22 @@
+{
+  "description": "Hand-worked 5x5 normal test case (4-neighbor connectivity)",
+  "grid": [
+    [1, 1, 1, 2, 2],
+    [1, 1, 0, 2, 2],
+    [1, 0, 0, 2, 3],
+    [0, 0, 2, 2, 3],
+    [0, 2, 2, 3, 3]
+  ],
+  "start_row": 0,
+  "start_col": 0,
+  "new_color": 9,
+  "connectivity": 4,
+  "expected_grid": [
+    [9, 9, 9, 2, 2],
+    [9, 9, 0, 2, 2],
+    [9, 0, 0, 2, 3],
+    [0, 0, 2, 2, 3],
+    [0, 2, 2, 3, 3]
+  ],
+  "expected_cells_painted": 6
+}
